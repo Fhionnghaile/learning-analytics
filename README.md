@@ -1,5 +1,7 @@
 # Learning Analytics — reproducible pipeline, honest model, three dashboards
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/learning-analytics/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/learning-analytics)
+
 <!-- at-a-glance -->
 > **A reproducible learning-analytics pipeline with an honest model — no leakage, stated limits.**  
 > **Result:** 11 tests; a reproducible end-to-end run.  
