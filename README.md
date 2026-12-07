@@ -19,6 +19,15 @@ worth — with a methods section that is honest about confounding.
 > stack — a Python/Streamlit dashboard, a **Power BI** model, and an **Excel** what-if
 > model, all reading the same numbers.
 
+## Run it
+
+```bash
+pip install -e ".[dev,dashboard]"
+make all        # regenerate the raw data, every figure and the Power BI star schema
+make test       # pipeline and model tests
+make dashboard  # open the Streamlit dashboard
+```
+
 ## Reproducible by construction
 
 ```
